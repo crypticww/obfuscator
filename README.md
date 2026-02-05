@@ -1,3 +1,7 @@
+# Syncrya Lua-U Obfuscator v1.7
+### By cryptic (solidpainmotion or c48r on discord)
+**Copy this into your executor: **
+
 ```lua
 --[[
 Syncrya Lua-U Obfuscator v1.7
