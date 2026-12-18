@@ -1,11 +1,11 @@
 # Syncrya Lua-U Obfuscator v1.7
-### By cryptic (solidpainmotion or c48r on discord)
+### By cryptic (c48r on discord)
 **Copy this into your executor:**
 
 ```lua
 --[[
 Syncrya Lua-U Obfuscator v1.7
-By cryptic (solidpainmotion or c48r on discord)
+By cryptic (c48r on discord)
 https://github.com/crypticww/obfuscator
 
 - Obfuscated code will be copied to your clipboard automatically -
